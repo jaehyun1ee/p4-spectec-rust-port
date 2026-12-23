@@ -36,6 +36,8 @@ parser and the high-level architecture of the tool.
   [P4-SpecTec: Mechanized Language Definition for P4](https://www.youtube.com/watch?v=a97P7VvCg6k&t=1070s).
 * **HATRA 2025**:
   [P4-SpecTec: A Language Mechanization Framework for P4](https://www.youtube.com/watch?v=Y_lRXfUszF0&t=1278s).
+* **FSE 2026**:
+  [Failing with Purpose: Dangling Coverage-Guided Negative Test Generation from a Mechanized P4 Type System](https://dl.acm.org/doi/10.1145/3797109).
 * **OOPSLA 2026**:
   [P4-SpecTec: Integrating a Language Mechanization Framework into the Real-World P4 Specification](https://dl.acm.org/doi/10.1145/3839535).
 
